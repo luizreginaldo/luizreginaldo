@@ -1,20 +1,18 @@
-## Hi there 👋
+### Hi, I'm Luiz Reginaldo 👋
 
-I am an experienced PHP software engineer with skills in web development, using the Laravel framework, MySQL, Linux, Docker, Git, Github, Jira, system integration, and APIs. I also have solid experience with SQS, S3, EC2, Lambda, and DynamoDB, as well as other programming languages such as Java, Kotlin, and Apache Camel.
+Senior Software Engineer at [Bionexo](https://bionexo.com), building automation for **healthcare Revenue Cycle Management (RCM)** with PHP, Laravel, Java and AWS, and using AI agents to ship faster without cutting corners on quality.
 
-Throughout my career, I have worked on various software projects, delivering efficient, scalable, and high-quality solutions to clients in different industries. I am passionate about developing innovative solutions that meet the needs of end-users.
+- 🏥 Bots and integrations connecting hospitals and health insurers: eligibility, prior authorization, TISS billing, reconciliation and claim denial appeals
+- 🧩 End to end: Laravel APIs, React + TypeScript front ends, React Native + Expo mobile apps
+- 🤖 AI-assisted engineering with Claude Code, ChatGPT, GitHub Copilot and MCP servers, backed by tests and CI
+- 🌎 Uberaba, Brazil · remote since 2015 · building for the web since 2011
 
-<!--
-**luizreginaldo/luizreginaldo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### Stack
 
-Here are some ideas to get you started:
+<img src="https://skillicons.dev/icons?i=php,laravel,java,kotlin,aws,mysql,react,ts,docker,linux,githubactions" alt="PHP, Laravel, Java, Kotlin, AWS, MySQL, React, TypeScript, Docker, Linux, GitHub Actions" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Also: Apache Camel · Amazon SQS · AWS Lambda · DynamoDB · React Native · Expo · RPA · Selenium · Sentry · PostHog
+
+#### Find me
+
+🌐 [luizreginaldo.com](https://luizreginaldo.com) · 💼 [LinkedIn](https://www.linkedin.com/in/luizreginaldo/) · ✉️ [contato@luizreginaldo.com](mailto:contato@luizreginaldo.com)
